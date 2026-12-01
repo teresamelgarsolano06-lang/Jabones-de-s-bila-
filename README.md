@@ -1,7 +1,4 @@
-# Jabones-de-s-bila-
-Naturales y Artesanales calidad premium para la piel 
 
-  
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -32,7 +29,7 @@ Naturales y Artesanales calidad premium para la piel
       align-items: center;
       justify-content: center;
       margin: 40px auto 20px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
     }
     .logo-icon {
       font-size: 60px;
@@ -53,7 +50,7 @@ Naturales y Artesanales calidad premium para la piel
     /* 🧭 BOTONES DE NAVEGACIÓN */
     .nav-buttons {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(4, 1fr);
       gap: 20px;
       max-width: 500px;
       margin: 0 auto 60px;
@@ -66,7 +63,8 @@ Naturales y Artesanales calidad premium para la piel
       border-radius: 50px;
       font-size: 20px;
       color: #2e7d32;
-      box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+      box-shadow: 0 3px 8px rgba(0,0,0,0.06);
+      cursor: pointer;
     }
     .nav-btn:nth-child(5) {
       grid-column: 1 / -1;
@@ -103,6 +101,7 @@ Naturales y Artesanales calidad premium para la piel
       padding: 15px 40px;
       border-radius: 50px;
       font-size: 20px;
+      cursor: pointer;
     }
 
     /* 🛍️ PRODUCTOS */
@@ -111,7 +110,7 @@ Naturales y Artesanales calidad premium para la piel
       border-radius: 16px;
       padding: 30px 20px;
       margin-bottom: 30px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
     }
     .producto img {
       width: 120px;
@@ -143,6 +142,7 @@ Naturales y Artesanales calidad premium para la piel
       padding: 12px 35px;
       border-radius: 50px;
       font-size: 19px;
+      cursor: pointer;
     }
 
     /* 📖 NOSOTROS */
@@ -172,7 +172,7 @@ Naturales y Artesanales calidad premium para la piel
     .carrito p {
       font-size: 22px;
       color: #777;
-      margin-bottom: 20px;
+      margin: 15px 0;
     }
     .carrito .total {
       font-size: 32px;
@@ -181,12 +181,13 @@ Naturales y Artesanales calidad premium para la piel
       margin-bottom: 30px;
     }
     .btn-vaciar {
-      background: #ffccbc;
+      background: #ffcdd2;
       color: #d84315;
       border: none;
       padding: 12px 30px;
       border-radius: 50px;
       font-size: 19px;
+      cursor: pointer;
     }
 
     /* 📞 CONTACTO */
@@ -218,8 +219,9 @@ Naturales y Artesanales calidad premium para la piel
     <span class="logo-icon">🌿</span>
   </div>
   <h1>Jabones de Sábila</h1>
-  <p class="subtitulo">Naturales y Artesanales — Calidad<br>Premium para tu piel</p>
+  <p class="subtitulo">Naturales y Artesanales — Calidad Premium para tu piel</p>
 
+  <!-- 🧭 MENÚ -->
   <div class="nav-buttons">
     <button class="nav-btn">Inicio</button>
     <button class="nav-btn">Catálogo</button>
@@ -228,86 +230,87 @@ Naturales y Artesanales calidad premium para la piel
     <button class="nav-btn">Contacto</button>
   </div>
 
-  <!-- 🌸 BIENVENIDOS -->
+  <hr class="divider">
+
+  <!-- 🌸 BIENVENIDA -->
   <section>
     <h2>¡Bienvenidos!</h2>
-    <hr class="divider">
     <p class="bienvenido-texto">Jabones artesanales elaborados con sábila fresca y los mejores ingredientes naturales. Hechos a mano con dedicación y amor para cuidar tu piel.</p>
     <button class="btn-ver-productos">Ver nuestros productos</button>
   </section>
 
+  <hr class="divider">
+
   <!-- 🛍️ NUESTROS PRODUCTOS -->
   <section>
     <h2>Nuestros Productos</h2>
-    <hr class="divider">
 
     <!-- 🟢 JABÓN DE SÁBILA -->
     <div class="producto">
       <img src="sabila.jpg" alt="Jabón de Sábila Puro">
       <h3>Jabón de Sábila Puro</h3>
-      <p class="descripcion">100% natural, suave e hidratante</p>
+      <p class="descripcion">100% natural, hidrata y suaviza tu piel</p>
       <p class="precio">42 Bs</p>
-      <button class="btn-agregar">Agregar al carrito 🛒</button>
+      <button class="btn-agregar">Agregar al carrito</button>
     </div>
 
     <!-- 💜 JABÓN CON LAVANDA -->
     <div class="producto">
       <img src="lavanda.jpg" alt="Jabón con Lavanda">
       <h3>Jabón con Lavanda</h3>
-      <p class="descripcion">Relajante y delicado con tu piel</p>
+      <p class="descripcion">Relajante y suave para la piel</p>
       <p class="precio">45 Bs</p>
-      <button class="btn-agregar">Agregar al carrito 🛒</button>
+      <button class="btn-agregar">Agregar al carrito</button>
     </div>
 
     <!-- 🍯 JABÓN CON MIEL -->
     <div class="producto">
       <img src="miel.jpg" alt="Jabón con Miel">
       <h3>Jabón con Miel</h3>
-      <p class="descripcion">Hidratación profunda y suavidad</p>
+      <p class="descripcion">Hidratante profundo, suavidad extra</p>
       <p class="precio">48 Bs</p>
-      <button class="btn-agregar">Agregar al carrito 🛒</button>
+      <button class="btn-agregar">Agregar al carrito</button>
     </div>
 
     <!-- ✨ EDICIÓN PREMIUM -->
     <div class="producto">
       <img src="premium.jpg" alt="Edición Especial Premium">
       <h3>Edición Especial Premium</h3>
-      <p class="descripcion">Sábila + mezcla de aceites esenciales</p>
+      <p class="descripcion">Sábila pura con aceites esenciales</p>
       <p class="precio">55 Bs</p>
-      <button class="btn-agregar">Agregar al carrito 🛒</button>
+      <button class="btn-agregar">Agregar al carrito</button>
     </div>
   </section>
+
+  <hr class="divider">
 
   <!-- 📖 NOSOTROS -->
   <section class="nosotros">
     <h2>Nosotros</h2>
-    <hr class="divider">
-
     <h3>Bienvenidos a Jabones de Sábila</h3>
-    <p>Somos un emprendimiento dedicado a crear jabones artesanales de la más alta calidad. Utilizamos sábila de cultivo local e ingredientes seleccionados, sin químicos agresivos ni aditivos artificiales.</p>
-
+    <p>Somos un emprendimiento familiar dedicado a elaborar jabones artesanales 100% naturales.</p>
     <h3>Nuestra Misión</h3>
-    <p>Ofrecer productos naturales de primera calidad, cuidando cada detalle para que tu piel reciba lo mejor de la naturaleza.</p>
-
+    <p>Ofrecer productos naturales de alta calidad que cuiden tu piel y el medio ambiente.</p>
     <h3>Nuestra Visión</h3>
-    <p>Ser reconocidos como una marca de confianza y excelencia, valorada por la calidad y pureza de nuestros productos artesanales.</p>
-
-    <p class="frase">"Lo natural, hecho con amor, vale más" 💚</p>
+    <p>Ser reconocidos como una marca de confianza en productos naturales artesanales.</p>
+    <p class="frase">"Lo natural, lo mejor para ti" 💚</p>
   </section>
+
+  <hr class="divider">
 
   <!-- 🛒 MI CARRITO -->
   <section class="carrito">
     <h2>🛒 Mi Carrito de Compras</h2>
-    <hr class="divider">
     <p>Tu carrito está vacío.</p>
     <p class="total">Total: 0 Bs</p>
     <button class="btn-vaciar">Vaciar carrito</button>
   </section>
 
-  <!-- 📞 CONTACTO -->
+  <hr class="divider">
+
+  <!-- 📞 CONTÁCTANOS -->
   <section class="contacto">
     <h2>📞 Contáctanos</h2>
-    <hr class="divider">
     <p>📱 Teléfono: 69373245</p>
     <p>Gracias por elegir productos naturales 💚</p>
   </section>
@@ -320,5 +323,10 @@ Naturales y Artesanales calidad premium para la piel
 </body>
 </html>
  
+ 
+
+
+  
+
  
  
